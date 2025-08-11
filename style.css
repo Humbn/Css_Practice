@@ -1,0 +1,14 @@
+h1 {
+font-family:'Century Gothic'; 
+text-align: center;
+}
+h3 {
+    font-family:'Century Gothic';
+    text-align: center;}
+p {
+    font-family: 'Yu Gothic';
+    text-align: center;
+}
+body {
+    background-color: darkgreen;
+}
